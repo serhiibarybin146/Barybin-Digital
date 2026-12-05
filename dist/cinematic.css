@@ -49,6 +49,19 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 
 .skip-link:focus { transform: none; }
 
+.demo-notice {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: .65rem;
+  margin: 0;
+  padding: .4rem var(--gutter);
+  color: var(--paper);
+  background: var(--ink);
+  font-size: .8125rem;
+  text-align: center;
+}
+
 .site-header {
   position: sticky;
   z-index: 5;
