@@ -3,10 +3,297 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0;url=cinematic.html">
-  <title>Nordic Vet | Dyreklinikk i Halden</title>
+  <meta name="theme-color" content="#f5f4ec">
+  <meta name="description" content="Uoffisielt forslag til ny nettside for Nordic Vet i Halden, laget av Barybin Digital.">
+  <title>Nordic Vet | Nettsideforslag fra Barybin Digital</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="cinematic/barlow-condensed-extrabold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="cinematic.css?v=demo-notice">
+  <script src="cinematic.js?v=smooth-hero" defer></script>
+  <script src="request.js?v=price-list-options" defer></script>
 </head>
 <body>
-  <a href="cinematic.html">Åpne Nordic Vet</a>
+  <a class="skip-link" href="#innhold">Hopp til innhold</a>
+  <p class="demo-notice"><strong>Nettsidedemo</strong></p>
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="Nordic Vet, forsiden"><span class="wordmark-paw" aria-hidden="true"></span>Nordic<span>Vet</span></a>
+    <nav aria-label="Hovedmeny">
+      <a class="nav-prices" href="#priser">Priser</a>
+      <a class="nav-contact" href="#kontakt">Kontakt</a>
+      <a class="button button--small" href="tel:+4769181869" aria-label="Ring klinikken"><span>Ring<span class="call-label-full"> klinikken</span></span></a>
+    </nav>
+  </header>
+
+  <main id="innhold" tabindex="-1">
+    <section class="scene" aria-labelledby="hero-title">
+      <div class="stage">
+        <div class="cover">
+          <div class="cover-backdrop" aria-hidden="true"></div>
+          <h1 id="hero-title">Nordic Vet</h1>
+          <img class="cover-subject" src="cinematic/hero-dog.webp" width="1105" height="1423" alt="" fetchpriority="high">
+        </div>
+        <div class="hero-copy">
+          <p class="hero-location">Din veterinær<br> i Halden.</p>
+          <p class="hero-description">Vaksinasjon, tannbehandling og kirurgi for hund og katt.</p>
+          <div class="hero-actions">
+            <a class="button" href="#timebestilling">Be om time</a>
+            <a class="text-link" href="#priser">Se priser</a>
+          </div>
+        </div>
+        <div class="exam-photo" aria-hidden="true">
+          <img src="cinematic/consultation.webp" width="1672" height="941" alt="" fetchpriority="low">
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-services" aria-labelledby="featured-title">
+      <div class="section-shell">
+        <div class="section-heading">
+          <h2 id="featured-title">Et utvalg<br>behandlinger.</h2>
+          <a class="text-link" href="#prisliste">Se alle priser</a>
+        </div>
+        <div class="service-gallery">
+          <article>
+            <a class="service-feature" href="#pris-vaksine-hund">
+              <div class="service-media">
+                <img src="cinematic/vaccination.webp" width="1200" height="800" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="service-caption">
+                <h3>Vaksinasjon av hund</h3>
+                <span>690 kr</span>
+              </div>
+              <p>Nobivac DHPPi</p>
+            </a>
+          </article>
+          <article>
+            <a class="service-feature" href="#pris-tannrens-katt">
+              <div class="service-media">
+                <img src="cinematic/cat-dental.webp" width="1200" height="800" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="service-caption">
+                <h3>Tannrens for katt</h3>
+                <span>1 190 kr</span>
+              </div>
+              <p>Pris for selve tannrensen</p>
+            </a>
+          </article>
+          <article>
+            <a class="service-feature" href="#pris-mikrochip">
+              <div class="service-media">
+                <img src="cinematic/microchip.webp" width="1200" height="800" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="service-caption">
+                <h3>ID-merking</h3>
+                <span>900 kr</span>
+              </div>
+              <p>Merking med mikrochip</p>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="full-prices" id="prisliste" aria-labelledby="catalog-title">
+      <div class="section-shell">
+        <div class="section-heading" id="priser">
+          <h2 id="catalog-title">Full prisliste.</h2>
+        </div>
+        <div class="catalog-layout">
+          <nav class="catalog-nav" aria-label="Priskategorier">
+            <a href="#pris-vaksiner">Vaksiner</a>
+            <a href="#pris-tenner">Tannbehandling</a>
+            <a href="#pris-kirurgi">Kirurgi og kastrering</a>
+            <a href="#pris-pakker">Pakker</a>
+            <a href="#pris-annet">Pass, ID og annet</a>
+          </nav>
+          <div class="catalog-content">
+            <section class="price-category" id="pris-vaksiner" aria-labelledby="vaccines-title">
+              <h3 id="vaccines-title">Vaksiner</h3>
+              <div class="price-pair">
+                <div>
+                  <h4>Hund</h4>
+                  <dl class="price-list">
+                    <div id="pris-vaksine-hund"><dt>Nobivac DHPPi</dt><dd>690 kr</dd></div>
+                    <div><dt>Nobivac Pi</dt><dd>690 kr</dd></div>
+                    <div><dt>Nobivac BbPi</dt><dd>690 kr</dd></div>
+                    <div><dt>Nobivac Respira</dt><dd>690 kr</dd></div>
+                    <div><dt>Versiguard Rabies</dt><dd>750 kr</dd></div>
+                  </dl>
+                </div>
+                <div>
+                  <h4>Katt</h4>
+                  <dl class="price-list">
+                    <div><dt>Nobivac Tricat</dt><dd>690 kr</dd></div>
+                    <div><dt>Nobivac Ducat</dt><dd>690 kr</dd></div>
+                    <div><dt>Purevax RCP</dt><dd>690 kr</dd></div>
+                    <div><dt>Purevax RCPCh</dt><dd>690 kr</dd></div>
+                    <div><dt>Versiguard Rabies</dt><dd>750 kr</dd></div>
+                  </dl>
+                </div>
+              </div>
+            </section>
+
+            <section class="price-category" id="pris-tenner" aria-labelledby="dental-title">
+              <h3 id="dental-title">Tannbehandling</h3>
+              <div class="price-pair">
+                <div>
+                  <h4>Hund</h4>
+                  <dl class="price-list">
+                    <div><dt>Tannrengjøring</dt><dd>1 700 kr</dd></div>
+                    <div><dt>Tannrøntgen i forbindelse med tannrengjøring</dt><dd>500–1 500 kr</dd></div>
+                  </dl>
+                </div>
+                <div>
+                  <h4>Katt</h4>
+                  <dl class="price-list">
+                    <div id="pris-tannrens-katt"><dt>Tannrengjøring</dt><dd>1 190 kr</dd></div>
+                    <div><dt>Tannrøntgen i forbindelse med tannrengjøring</dt><dd>500–1 500 kr</dd></div>
+                  </dl>
+                </div>
+              </div>
+            </section>
+
+            <section class="price-category" id="pris-kirurgi" aria-labelledby="surgery-title">
+              <h3 id="surgery-title">Kirurgi og kastrering</h3>
+              <h4>Kirurgi</h4>
+              <dl class="price-list">
+                <div><dt>Kastrering hannkatt</dt><dd>990 kr</dd></div>
+                <div><dt>Kastrering hunnkatt</dt><dd>2 100 kr</dd></div>
+                <div><dt>Kastrering hannhund</dt><dd>5 900 kr</dd></div>
+                <div>
+                  <dt>Operasjon pyometra hund<span>Ekskl. diagnostisering.</span></dt>
+                  <dd>Fra 15 000 kr</dd>
+                </div>
+                <div>
+                  <dt>Keisersnitt hund<span>Ekskl. diagnostisering.</span></dt>
+                  <dd>Fra 13 000 kr</dd>
+                </div>
+              </dl>
+              <h4>Kjemisk kastrering</h4>
+              <dl class="price-list">
+                <div><dt>Kjemisk kastrering med Suprelorin 4,7 mg</dt><dd>1 700 kr</dd></div>
+                <div><dt>Kjemisk kastrering med Suprelorin 9,4 mg</dt><dd>2 700 kr</dd></div>
+              </dl>
+            </section>
+
+            <section class="price-category" id="pris-pakker" aria-labelledby="packages-title">
+              <h3 id="packages-title">Pakker</h3>
+              <h4>Valper og kattunger</h4>
+              <dl class="price-list">
+                <div>
+                  <dt>Valpepakke<span>Helseattest, Nobivac DHPPi og chipmerking. Pris per valp når hele kullet kommer samtidig.</span></dt>
+                  <dd>999 kr</dd>
+                </div>
+                <div>
+                  <dt>Kattungepakke<span>Helseattest, Nobivac Tricat og chipmerking. Pris per kattunge når hele kullet kommer samtidig.</span></dt>
+                  <dd>999 kr</dd>
+                </div>
+                <div>
+                  <dt>Kattungepakke med NRR-chip<span>Helseattest, Nobivac Tricat og chipmerking med NRR-chip. Pris per kattunge når hele kullet kommer samtidig.</span></dt>
+                  <dd>699 kr</dd>
+                </div>
+              </dl>
+              <h4>Kastrering, vaksine og ID-chip</h4>
+              <dl class="price-list">
+                <div><dt>Hunnkatt kastrering, vaksine og ID-chip</dt><dd>3 000 kr</dd></div>
+                <div><dt>Hannkatt kastrering, vaksine og ID-chip</dt><dd>1 890 kr</dd></div>
+              </dl>
+              <p class="price-qualifier">Ved grunnimmunisering tilkommer kostnad for vaksine nr. 2 etter 4 uker.</p>
+            </section>
+
+            <section class="price-category" id="pris-annet" aria-labelledby="other-title">
+              <h3 id="other-title">Pass, ID og annet</h3>
+              <dl class="price-list">
+                <div><dt>EU-pass for hund, katt og ilder</dt><dd>500 kr</dd></div>
+                <div>
+                  <dt>Attestering av ormekur i dyrepass<span>Medisin kommer i tillegg.</span></dt>
+                  <dd>130 kr</dd>
+                </div>
+                <div id="pris-mikrochip"><dt>ID-merking med microchip</dt><dd>900 kr</dd></div>
+                <div><dt>Kloklipp</dt><dd>200 kr</dd></div>
+                <div>
+                  <dt>Resept<span>Dyret må ha vært inne for undersøkelse i løpet av det siste året.</span></dt>
+                  <dd>150 kr</dd>
+                </div>
+              </dl>
+            </section>
+
+            <aside class="catalog-note" aria-labelledby="price-note-title">
+              <h3 id="price-note-title">Prisendringer og avbestilling</h3>
+              <p>Med forbehold om at feil og endringer i pris kan forekomme. Ved avbestilling senere enn 24 timer før oppsatt time, vil du bli belastet med en avgift på 690 kr.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="booking" id="timebestilling" aria-labelledby="booking-title">
+      <div class="section-shell">
+        <div class="section-heading booking-heading">
+          <h2 id="booking-title">Be om time.</h2>
+          <p>Velg behandling, så kan klinikken kontakte deg for å avtale en time.</p>
+        </div>
+        <p id="booking-fallback">Ring <a href="tel:+4769181869">69 18 18 69</a> for å avtale en time hos klinikken.</p>
+        <form class="booking-form" id="request-form" aria-describedby="request-note" hidden>
+          <div class="booking-contact">
+            <label class="booking-field">Navn (test)
+              <input autocomplete="off" maxlength="80" required>
+            </label>
+            <label class="booking-field">Telefon (test)
+              <input type="tel" autocomplete="off" maxlength="35" required>
+            </label>
+            <label class="booking-field">Kjæledyr
+              <select id="request-pet" required>
+                <option value="">Velg kjæledyr</option><option>Hund</option><option>Katt</option><option>Annet</option>
+              </select>
+            </label>
+            <label class="booking-field">Kjæledyrets navn (valgfritt)
+              <input name="petName" autocomplete="off" maxlength="80" placeholder="For eksempel Luna">
+            </label>
+            <div id="request-other-pet-field" hidden>
+              <label class="booking-field">Hvilket dyr?
+                <input id="request-other-pet" autocomplete="off" maxlength="80" placeholder="For eksempel ilder" disabled>
+              </label>
+            </div>
+            <label class="booking-field">Behandling
+              <select id="request-treatment" required>
+                <option value="">Velg behandling</option>
+              </select>
+            </label>
+          </div>
+          <label class="booking-field request-preference">Ønsket dag eller tidspunkt (valgfritt)
+            <input autocomplete="off" maxlength="120" placeholder="For eksempel tirsdag etter kl. 12">
+          </label>
+          <p id="request-note" class="booking-hours-note">Dette er en demo. Bruk testdata. Ingen forespørsel sendes til klinikken.</p>
+          <div class="booking-actions">
+            <button class="button" type="submit">Send demoforespørsel</button>
+            <a class="text-link" href="tel:+4769181869">Ring klinikken</a>
+          </div>
+          <div class="booking-confirmation" id="request-confirmation" tabindex="-1" hidden>
+            <h3>Demoforespørselen er fullført</h3>
+            <p>Ingen opplysninger er sendt til klinikken, og ingen time er bestilt.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="kontakt" aria-labelledby="contact-title">
+    <div class="content-grid">
+      <h2 id="contact-title">Kontakt og åpningstider</h2>
+      <div class="contact-details">
+        <p>Ring oss for å avtale en time, eller <a class="text-link" href="#timebestilling">fyll ut skjemaet</a> for å be om time.</p>
+        <a class="footer-phone" href="tel:+4769181869">69 18 18 69</a>
+        <address>Sørlifjellet 4, 1788 Halden</address>
+        <dl class="contact-hours">
+          <div><dt>Mandag–fredag</dt><dd>08:00–16:00</dd></div>
+          <div><dt>Veterinær til stede fra</dt><dd>08:30</dd></div>
+        </dl>
+        <div class="footer-links">
+          <a class="text-link" href="https://maps.app.goo.gl/UmmuojnNu67BAPyR6">Veibeskrivelse</a>
+          <a class="text-link" href="#timebestilling">Be om time</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
