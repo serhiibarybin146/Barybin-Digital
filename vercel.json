@@ -1,1 +1,8 @@
-{ "framework": null, "outputDirectory": "dist", "cleanUrls": true }
+{
+  "framework": null,
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/cinematic", "destination": "/", "permanent": true }
+  ]
+}
